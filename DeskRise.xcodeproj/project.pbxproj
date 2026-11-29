@@ -1,0 +1,406 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0273D67BC17F6D8DEFCB5B6D /* DeskRiseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1102DE5067501A11B078C14D /* DeskRiseApp.swift */; };
+		1C3E82C2C848DC205C4593AA /* DeskRiseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 384DCF3210B2F6740403F308 /* DeskRiseKit */; };
+		1C839C829FA2AD347099A8EB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8513BFB25B130591D55845B1 /* SettingsView.swift */; };
+		39B006E647C8C64F3A929361 /* DeskPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8F4EB5F6A59D33EB789A91 /* DeskPickerView.swift */; };
+		4595C1B080B5B11E5254E952 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 30DF77C6EF325C6657F0C75A /* Localizable.xcstrings */; };
+		8201D771D1C60A747A9900CE /* MacSignals.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9AC061D30CAB849B169F8C3 /* MacSignals.swift */; };
+		8A3B2241D2CB19A01578D30E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47217123B7EB5405E708955C /* Assets.xcassets */; };
+		8C85E1A95F80CDD2502ADCA3 /* LoginItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66DA11DDD54EA543F5C6366 /* LoginItem.swift */; };
+		977D98C33543E98CCE6D8F3F /* BluetoothDeskLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B2424684C6754C65129C2E /* BluetoothDeskLink.swift */; };
+		D7297AB00D90169B5553ED3E /* DeskScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09275986B39699CF6B0A3B90 /* DeskScanner.swift */; };
+		EB5A711FBF72B19FF3C3BC9B /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713777FBCE783285CAAADB4D /* Strings.swift */; };
+		F65311F7475EECAEF0ABBAD5 /* MenuContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E522BBDC8EA1418461CD6EA9 /* MenuContent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09275986B39699CF6B0A3B90 /* DeskScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskScanner.swift; sourceTree = "<group>"; };
+		1102DE5067501A11B078C14D /* DeskRiseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskRiseApp.swift; sourceTree = "<group>"; };
+		30DF77C6EF325C6657F0C75A /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		47217123B7EB5405E708955C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		713777FBCE783285CAAADB4D /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		73B2424684C6754C65129C2E /* BluetoothDeskLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothDeskLink.swift; sourceTree = "<group>"; };
+		7B8F4EB5F6A59D33EB789A91 /* DeskPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskPickerView.swift; sourceTree = "<group>"; };
+		8513BFB25B130591D55845B1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B090739EDA5FD3F81723E1B2 /* DeskRise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeskRise.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9AC061D30CAB849B169F8C3 /* MacSignals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSignals.swift; sourceTree = "<group>"; };
+		CA39E4DEEE3062DA8E62D2A4 /* DeskRiseKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DeskRiseKit; path = DeskRiseKit; sourceTree = SOURCE_ROOT; };
+		E522BBDC8EA1418461CD6EA9 /* MenuContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuContent.swift; sourceTree = "<group>"; };
+		E66DA11DDD54EA543F5C6366 /* LoginItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItem.swift; sourceTree = "<group>"; };
+		EDB98B6FD40480A66930544C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		024696D83BBFC24C6C675A1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C3E82C2C848DC205C4593AA /* DeskRiseKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		40CD929C858DAC8FEB1A2853 /* DeskRise */ = {
+			isa = PBXGroup;
+			children = (
+				47217123B7EB5405E708955C /* Assets.xcassets */,
+				73B2424684C6754C65129C2E /* BluetoothDeskLink.swift */,
+				7B8F4EB5F6A59D33EB789A91 /* DeskPickerView.swift */,
+				1102DE5067501A11B078C14D /* DeskRiseApp.swift */,
+				09275986B39699CF6B0A3B90 /* DeskScanner.swift */,
+				EDB98B6FD40480A66930544C /* Info.plist */,
+				30DF77C6EF325C6657F0C75A /* Localizable.xcstrings */,
+				E66DA11DDD54EA543F5C6366 /* LoginItem.swift */,
+				C9AC061D30CAB849B169F8C3 /* MacSignals.swift */,
+				E522BBDC8EA1418461CD6EA9 /* MenuContent.swift */,
+				8513BFB25B130591D55845B1 /* SettingsView.swift */,
+				713777FBCE783285CAAADB4D /* Strings.swift */,
+			);
+			path = DeskRise;
+			sourceTree = "<group>";
+		};
+		5BDC86C153FE0EE38D5394BC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B090739EDA5FD3F81723E1B2 /* DeskRise.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8080AF5D1598A5D412DDD3E3 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				CA39E4DEEE3062DA8E62D2A4 /* DeskRiseKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		F9AB1E788CF9DE6DA8FC3BE4 = {
+			isa = PBXGroup;
+			children = (
+				40CD929C858DAC8FEB1A2853 /* DeskRise */,
+				8080AF5D1598A5D412DDD3E3 /* Packages */,
+				5BDC86C153FE0EE38D5394BC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB57FF490444D3E4C9F9715C /* DeskRise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 270CE0537C1CFEF64513E903 /* Build configuration list for PBXNativeTarget "DeskRise" */;
+			buildPhases = (
+				56415248B2E4F7C8C644FC00 /* Sources */,
+				5D8C9332175552DDE06379D4 /* Resources */,
+				024696D83BBFC24C6C675A1B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeskRise;
+			packageProductDependencies = (
+				384DCF3210B2F6740403F308 /* DeskRiseKit */,
+			);
+			productName = DeskRise;
+			productReference = B090739EDA5FD3F81723E1B2 /* DeskRise.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		38FD129E084BC0797F21EA51 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AB57FF490444D3E4C9F9715C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = B21D9C226BFDD54C77A0836E /* Build configuration list for PBXProject "DeskRise" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				nl,
+			);
+			mainGroup = F9AB1E788CF9DE6DA8FC3BE4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C451B39262A1F55356EED447 /* XCLocalSwiftPackageReference "DeskRiseKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5BDC86C153FE0EE38D5394BC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB57FF490444D3E4C9F9715C /* DeskRise */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D8C9332175552DDE06379D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A3B2241D2CB19A01578D30E /* Assets.xcassets in Resources */,
+				4595C1B080B5B11E5254E952 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		56415248B2E4F7C8C644FC00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				977D98C33543E98CCE6D8F3F /* BluetoothDeskLink.swift in Sources */,
+				39B006E647C8C64F3A929361 /* DeskPickerView.swift in Sources */,
+				0273D67BC17F6D8DEFCB5B6D /* DeskRiseApp.swift in Sources */,
+				D7297AB00D90169B5553ED3E /* DeskScanner.swift in Sources */,
+				8C85E1A95F80CDD2502ADCA3 /* LoginItem.swift in Sources */,
+				8201D771D1C60A747A9900CE /* MacSignals.swift in Sources */,
+				F65311F7475EECAEF0ABBAD5 /* MenuContent.swift in Sources */,
+				1C839C829FA2AD347099A8EB /* SettingsView.swift in Sources */,
+				EB5A711FBF72B19FF3C3BC9B /* Strings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		15456BD177B5E572E9C5B50B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DeskRise/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jipjacob.deskrise;
+				PRODUCT_NAME = DeskRise;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Debug;
+		};
+		2E9DDD6A0B39319578CB342E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEPLOYMENT_POSTPROCESSING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DeskRise/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jipjacob.deskrise;
+				PRODUCT_NAME = DeskRise;
+				SDKROOT = macosx;
+				STRIP_INSTALLED_PRODUCT = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Release;
+		};
+		AD28D14FDB753C7B9C92FA6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F3DDCC698C90341634CAD14B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		270CE0537C1CFEF64513E903 /* Build configuration list for PBXNativeTarget "DeskRise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15456BD177B5E572E9C5B50B /* Debug */,
+				2E9DDD6A0B39319578CB342E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B21D9C226BFDD54C77A0836E /* Build configuration list for PBXProject "DeskRise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD28D14FDB753C7B9C92FA6D /* Debug */,
+				F3DDCC698C90341634CAD14B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C451B39262A1F55356EED447 /* XCLocalSwiftPackageReference "DeskRiseKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = DeskRiseKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		384DCF3210B2F6740403F308 /* DeskRiseKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DeskRiseKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 38FD129E084BC0797F21EA51 /* Project object */;
+}

@@ -1,0 +1,48 @@
+# Generate DeskRise.xcodeproj with `xcodegen generate` (brew install xcodegen).
+# The generated project is committed, so building only needs Xcode.
+name: DeskRise
+options:
+  bundleIdPrefix: io.github.jipjacob
+  developmentLanguage: en
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+packages:
+  DeskRiseKit:
+    path: DeskRiseKit
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  DeskRise:
+    type: application
+    platform: macOS
+    sources:
+      - DeskRise
+    dependencies:
+      - package: DeskRiseKit
+    settings:
+      base:
+        PRODUCT_NAME: DeskRise
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.jipjacob.deskrise
+        INFOPLIST_FILE: DeskRise/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: NO
+        ENABLE_APP_SANDBOX: NO
+        SWIFT_STRICT_CONCURRENCY: complete
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      configs:
+        Release:
+          ARCHS: "arm64 x86_64"
+          ONLY_ACTIVE_ARCH: NO
+          # Strip debug info so the app carries no paths from the build machine.
+          DEPLOYMENT_POSTPROCESSING: YES
+          STRIP_INSTALLED_PRODUCT: YES
+          DEBUG_INFORMATION_FORMAT: dwarf-with-dsym

@@ -1,0 +1,746 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Add DeskRise in System Settings → General → Login Items.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voeg DeskRise toe in Systeeminstellingen → Algemeen → Inlogonderdelen."
+          }
+        }
+      }
+    },
+    "Automatically Raise": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch omhoog"
+          }
+        }
+      }
+    },
+    "Automatically raise is off": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch omhoog staat uit"
+          }
+        }
+      }
+    },
+    "Below %lld cm, halfway between the two, the desk counts as sitting and the timer runs.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onder %lld cm, halverwege de twee, telt het bureau als zitten en loopt de timer."
+          }
+        }
+      }
+    },
+    "Bluetooth is off": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth staat uit"
+          }
+        }
+      }
+    },
+    "Can't use this height": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan deze hoogte niet gebruiken"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleren"
+          }
+        }
+      }
+    },
+    "Change…": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wijzigen…"
+          }
+        }
+      }
+    },
+    "Check for updates automatically": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch op updates controleren"
+          }
+        }
+      }
+    },
+    "Choose it in the DeskRise menu to download it.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies hem in het DeskRise-menu om hem te downloaden."
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbonden"
+          }
+        }
+      }
+    },
+    "Connected · %lld cm": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbonden · %lld cm"
+          }
+        }
+      }
+    },
+    "Connected, waiting for height (move the desk a bit)": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbonden, wachten op hoogte (beweeg het bureau even)"
+          }
+        }
+      }
+    },
+    "Desk": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bureau"
+          }
+        }
+      }
+    },
+    "Desk didn't go up": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bureau ging niet omhoog"
+          }
+        }
+      }
+    },
+    "Desk goes up in %lld s": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bureau gaat over %lld s omhoog"
+          }
+        }
+      }
+    },
+    "Desk not found. Open Settings to pick it again.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bureau niet gevonden. Kies het opnieuw in Instellingen."
+          }
+        }
+      }
+    },
+    "DeskRise %@ Is Available…": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise %@ is beschikbaar…"
+          }
+        }
+      }
+    },
+    "DeskRise %@ is available": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise %@ is beschikbaar"
+          }
+        }
+      }
+    },
+    "DeskRise Settings": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise-instellingen"
+          }
+        }
+      }
+    },
+    "DeskRise may not use Bluetooth. Allow it in Settings.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise mag Bluetooth niet gebruiken. Sta het toe in Instellingen."
+          }
+        }
+      }
+    },
+    "First time? Hold the pairing button on the desk until its light blinks, and close the desk's app on your phone.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eerste keer? Houd de koppelknop op het bureau ingedrukt tot het lampje knippert, en sluit de bureau-app op je telefoon."
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algemeen"
+          }
+        }
+      }
+    },
+    "Height unknown": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoogte onbekend"
+          }
+        }
+      }
+    },
+    "Height: %@ (standing height %lld cm)": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoogte: %@ (stahoogte %lld cm)"
+          }
+        }
+      }
+    },
+    "Heights": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoogtes"
+          }
+        }
+      }
+    },
+    "I'll try again later.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ik probeer het straks opnieuw."
+          }
+        }
+      }
+    },
+    "Looking for your desk…": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoeken naar bureau…"
+          }
+        }
+      }
+    },
+    "Move the desk a bit first, so DeskRise can read its height.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beweeg het bureau eerst even, zodat DeskRise de hoogte kan lezen."
+          }
+        }
+      }
+    },
+    "No desk chosen. Open Settings to pick one.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen bureau gekozen. Kies er een in Instellingen."
+          }
+        }
+      }
+    },
+    "No desks found yet. Is the desk powered, and is its phone app closed?": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen bureaus gevonden. Staat het bureau aan, en is de app op je telefoon gesloten?"
+          }
+        }
+      }
+    },
+    "Not connected to the desk.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet verbonden met het bureau."
+          }
+        }
+      }
+    },
+    "Notifications are off, so you won't see a warning before the desk goes up.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meldingen staan uit, dus je krijgt geen waarschuwing voordat het bureau omhoog gaat."
+          }
+        }
+      }
+    },
+    "Open Bluetooth Settings": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth-instellingen openen"
+          }
+        }
+      }
+    },
+    "Open Login Items": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inlogonderdelen openen"
+          }
+        }
+      }
+    },
+    "Open Notification Settings": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meldingsinstellingen openen"
+          }
+        }
+      }
+    },
+    "Pause timer after %lld min without activity": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer pauzeren na %lld min zonder activiteit"
+          }
+        }
+      }
+    },
+    "Quit DeskRise": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise stoppen"
+          }
+        }
+      }
+    },
+    "Raise after sitting: %lld min": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omhoog na zitten: %lld min"
+          }
+        }
+      }
+    },
+    "Raising desk…": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bureau gaat omhoog…"
+          }
+        }
+      }
+    },
+    "Restart Timer": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer opnieuw starten"
+          }
+        }
+      }
+    },
+    "Search Again": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opnieuw zoeken"
+          }
+        }
+      }
+    },
+    "Searching for desks…": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoeken naar bureaus…"
+          }
+        }
+      }
+    },
+    "Settings…": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen…"
+          }
+        }
+      }
+    },
+    "Sit Down Now": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu omlaag"
+          }
+        }
+      }
+    },
+    "Sit Down Now takes the desk to %lld cm.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu omlaag zet het bureau op %lld cm."
+          }
+        }
+      }
+    },
+    "Sitting for %lld min, up in %lld min": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zit al %lld min, omhoog over %lld min"
+          }
+        }
+      }
+    },
+    "Sitting height: %lld cm": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zithoogte: %lld cm"
+          }
+        }
+      }
+    },
+    "Snooze %lld min": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snooze %lld min"
+          }
+        }
+      }
+    },
+    "Snooze: %lld min": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snooze: %lld min"
+          }
+        }
+      }
+    },
+    "Stand Up Now": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu omhoog"
+          }
+        }
+      }
+    },
+    "Standing height saved": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stahoogte opgeslagen"
+          }
+        }
+      }
+    },
+    "Standing height: %lld cm": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stahoogte: %lld cm"
+          }
+        }
+      }
+    },
+    "Start at login": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten bij inloggen"
+          }
+        }
+      }
+    },
+    "The desk now goes up to %lld cm.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het bureau gaat voortaan naar %lld cm."
+          }
+        }
+      }
+    },
+    "The sitting height must be below your standing height of %lld cm.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De zithoogte moet onder je stahoogte van %lld cm liggen."
+          }
+        }
+      }
+    },
+    "The sitting height must be lower than the standing height.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De zithoogte moet lager zijn dan de stahoogte."
+          }
+        }
+      }
+    },
+    "The standing height must be above your sitting height of %lld cm. Put the desk at your standing height first.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De stahoogte moet boven je zithoogte van %lld cm liggen. Zet het bureau eerst op je stahoogte."
+          }
+        }
+      }
+    },
+    "The warning can't be negative.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De melding vooraf kan niet negatief zijn."
+          }
+        }
+      }
+    },
+    "Time to stand up!": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tijd om te gaan staan!"
+          }
+        }
+      }
+    },
+    "Timer": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer"
+          }
+        }
+      }
+    },
+    "Times must be longer than 0.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tijden moeten langer dan 0 zijn."
+          }
+        }
+      }
+    },
+    "Too low for standing": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te laag voor staan"
+          }
+        }
+      }
+    },
+    "Use Current Height": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huidige hoogte gebruiken"
+          }
+        }
+      }
+    },
+    "Use Current Height as Standing Height": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huidige hoogte als stahoogte"
+          }
+        }
+      }
+    },
+    "Use This Desk": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit bureau gebruiken"
+          }
+        }
+      }
+    },
+    "Warn %lld s before": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melding %lld s vooraf"
+          }
+        }
+      }
+    },
+    "You're away, the timer continues when you're back": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je bent weg, de timer loopt verder als je terug bent"
+          }
+        }
+      }
+    },
+    "You're standing, the timer starts when the desk goes down": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je staat, de timer start als het bureau weer omlaag gaat"
+          }
+        }
+      }
+    },
+    "Your desk goes from %lld to %lld cm.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je bureau gaat van %lld tot %lld cm."
+          }
+        }
+      }
+    },
+    "Your desk goes up in %lld seconds. Snooze from the menu bar icon.": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Over %lld seconden gaat je bureau omhoog. Uitstellen kan via het icoon in de menubalk."
+          }
+        }
+      }
+    },
+    "away": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "weg"
+          }
+        }
+      }
+    },
+    "connected": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "verbonden"
+          }
+        }
+      }
+    },
+    "unknown": {
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "onbekend"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
