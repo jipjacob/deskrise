@@ -24,7 +24,7 @@ DeskRise is a small menu bar app for the Mac that works with your sit-stand desk
 |---|---|
 | IKEA IDÅSEN (Linak) | Tested |
 | Other Linak desks with Bluetooth (the *Desk Control* app) | Should work, but the height shown may be off |
-| TiMOTION desks with the TWD1 Bluetooth dongle (the *Smart Move+* app) | Experimental |
+| TiMOTION desks with the TWD1 Bluetooth dongle (the *Smart Move+* app) | Tested |
 
 You need a Mac with Bluetooth and macOS 14 Sonoma or later.
 
