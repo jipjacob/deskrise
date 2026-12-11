@@ -1,0 +1,94 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSBluetoothAlwaysUsageDescription": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise verbindet sich über Bluetooth mit deinem Sitz-Steh-Schreibtisch, um dessen Höhe zu lesen und ihn hochzufahren."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise connects to your sit-stand desk over Bluetooth to read its height and raise it."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise se conecta por Bluetooth a tu escritorio regulable en altura para leer su altura y subirlo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise se connecte en Bluetooth à votre bureau assis-debout pour lire sa hauteur et le faire monter."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise si connette alla tua scrivania sit-stand via Bluetooth per leggerne l'altezza e alzarla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRiseは、高さを読み取ったりデスクを上げたりするために、Bluetoothで昇降デスクに接続します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise는 높이를 읽고 책상을 올리기 위해 Bluetooth로 높이 조절 책상에 연결합니다."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise maakt via Bluetooth verbinding met je zit-stabureau om de hoogte te lezen en het omhoog te zetten."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise łączy się z Twoim biurkiem z regulacją wysokości przez Bluetooth, aby odczytywać jego wysokość i je podnosić."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O DeskRise se conecta à sua mesa de altura ajustável por Bluetooth para ler a altura e levantá-la."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise подключается к вашему столу с регулировкой высоты по Bluetooth, чтобы считывать его высоту и поднимать его."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise, yüksekliğini okumak ve yükseltmek için yüksekliği ayarlanabilir masanıza Bluetooth üzerinden bağlanır."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise 通过蓝牙连接你的升降桌，以读取其高度并将其升起。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DeskRise 透過藍牙連接你的升降桌，以讀取其高度並將其升起。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

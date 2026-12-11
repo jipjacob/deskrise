@@ -11,6 +11,7 @@
 		1C3E82C2C848DC205C4593AA /* DeskRiseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 384DCF3210B2F6740403F308 /* DeskRiseKit */; };
 		1C839C829FA2AD347099A8EB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8513BFB25B130591D55845B1 /* SettingsView.swift */; };
 		39B006E647C8C64F3A929361 /* DeskPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8F4EB5F6A59D33EB789A91 /* DeskPickerView.swift */; };
+		4050C3A1EC34C24177F1489E /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AEF001B4885D8141C78C7EC5 /* InfoPlist.xcstrings */; };
 		4595C1B080B5B11E5254E952 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 30DF77C6EF325C6657F0C75A /* Localizable.xcstrings */; };
 		8201D771D1C60A747A9900CE /* MacSignals.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9AC061D30CAB849B169F8C3 /* MacSignals.swift */; };
 		8A3B2241D2CB19A01578D30E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47217123B7EB5405E708955C /* Assets.xcassets */; };
@@ -30,6 +31,7 @@
 		73B2424684C6754C65129C2E /* BluetoothDeskLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothDeskLink.swift; sourceTree = "<group>"; };
 		7B8F4EB5F6A59D33EB789A91 /* DeskPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskPickerView.swift; sourceTree = "<group>"; };
 		8513BFB25B130591D55845B1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AEF001B4885D8141C78C7EC5 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		B090739EDA5FD3F81723E1B2 /* DeskRise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeskRise.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C9AC061D30CAB849B169F8C3 /* MacSignals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSignals.swift; sourceTree = "<group>"; };
 		CA39E4DEEE3062DA8E62D2A4 /* DeskRiseKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DeskRiseKit; path = DeskRiseKit; sourceTree = SOURCE_ROOT; };
@@ -59,6 +61,7 @@
 				1102DE5067501A11B078C14D /* DeskRiseApp.swift */,
 				09275986B39699CF6B0A3B90 /* DeskScanner.swift */,
 				EDB98B6FD40480A66930544C /* Info.plist */,
+				AEF001B4885D8141C78C7EC5 /* InfoPlist.xcstrings */,
 				30DF77C6EF325C6657F0C75A /* Localizable.xcstrings */,
 				E66DA11DDD54EA543F5C6366 /* LoginItem.swift */,
 				C9AC061D30CAB849B169F8C3 /* MacSignals.swift */,
@@ -161,6 +164,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				8A3B2241D2CB19A01578D30E /* Assets.xcassets in Resources */,
+				4050C3A1EC34C24177F1489E /* InfoPlist.xcstrings in Resources */,
 				4595C1B080B5B11E5254E952 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

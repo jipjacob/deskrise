@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> · <a href="docs/readme/README.zh-Hans.md">简体中文</a> · <a href="docs/readme/README.zh-Hant.md">繁體中文</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.pt-BR.md">Português (Brasil)</a> · <a href="docs/readme/README.it.md">Italiano</a> · <a href="docs/readme/README.nl.md">Nederlands</a> · <a href="docs/readme/README.pl.md">Polski</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.tr.md">Türkçe</a></p>
+
 <p align="center"><img src="docs/images/icon.png" alt="" width="128"></p>
 
 <h1 align="center">DeskRise</h1>
@@ -17,6 +19,7 @@ DeskRise is a small menu bar app for the Mac that works with your sit-stand desk
 - **Sit Down Now** and **Stand Up Now** from the menu bar
 - Tells you when a new version is out
 - Free and open source, no accounts, no tracking
+- In 14 languages: English, Chinese (Simplified and Traditional), Japanese, Korean, German, French, Spanish, Portuguese (Brazil), Italian, Dutch, Polish, Russian and Turkish
 
 ## Supported desks
 
